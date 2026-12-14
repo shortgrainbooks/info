@@ -12,9 +12,16 @@
 
 @import url(https://fonts.googleapis.com/css?family=Roboto);  
 
+@font-face {
+  font-family: nationalPark; /* set name */
+  src: url(NationalPark-Regular.woff2); /* url of the font */
+}
 
+* {
+   font-family: nationalPark;
+}
 
-html, body {font-family: "Comic Relief", sans-serif; }  
+/* html, body {font-family: nationalPark, sans-serif; }   */
 
 
 .words-wrapper { display: inline-block; position: relative; text-align: left; }  
@@ -32,10 +39,10 @@ html, body {font-family: "Comic Relief", sans-serif; }
 
    p {
         color: black;
-        font-family: 'Comic Relief';
+        font-family: nationalPark;
         }
         summary {
-        font-family: 'Comic Relief';
+        font-family: nationalPark;
         }
 
 
@@ -53,8 +60,7 @@ html, body {font-family: "Comic Relief", sans-serif; }
 </head>
 
 <div class="container">
-<!-- <div class="text ">  -->
-    <!-- <h1 class="center">Hello, I'm a<br>  -->
+
         <span class="words-wrapper"> 
             <p class="is-visible">
                 short grain is a collaborative publishing project by Eva Derryberry and William Love IV </p> 
@@ -62,8 +68,6 @@ html, body {font-family: "Comic Relief", sans-serif; }
                 <p>short grain is a collaborative publishing project by Eva Derryberry and William Love IV</p> 
                 <p>short grain is a collaborative publishing project by William Love IV and Eva Derryberry</p> 
         </span> 
-    <!-- </h1>  -->
-<!-- </div> -->
 
 
     <p> short grain makes... 
@@ -91,8 +95,12 @@ html, body {font-family: "Comic Relief", sans-serif; }
     
     <br>
 
+    <!-- <p>
+        submit to our <a href="mailto:shortgrainbooks@gmail.com" style="color:black">SENSORY POETICS OPEN CALL...</a>
+    </p> -->
+
     <p>
-        email us at  <a href="mailto:shortgrainbooks@gmail.com" style="color:black">shortgrainbooks@gmail.com</a>
+        <!-- or --> email us at  <a href="mailto:shortgrainbooks@gmail.com" style="color:black">shortgrainbooks@gmail.com</a>
     </p>
 
 
